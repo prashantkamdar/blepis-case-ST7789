@@ -15,3 +15,7 @@ This is a fork of the Blepis Case project by HackMods. You can find their origin
 https://github.com/HackModsOrg/blepis-case
 
 Many thanks to **0xArya** and their entire team to create this project.
+
+
+
+![ST7789 Case](preview.png)
